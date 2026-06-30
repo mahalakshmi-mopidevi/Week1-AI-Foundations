@@ -1,0 +1,34 @@
+5.SQL
+
+-----------------Create table------------------
+Employee table created successfully!
+-----------------Insert records------------------
+Records inserted successfully!
+-----------------Display------------------
+Employee Records
+------------------------------
+ID        : 101
+Name      : Alice
+Department: IT
+Salary    : 50000
+------------------------------
+ID        : 102
+Name      : Bob
+Department: HR
+Salary    : 45000
+------------------------------
+ID        : 103
+Name      : Charlie
+Department: Finance
+Salary    : 60000
+------------------------------
+ID        : 104
+Name      : David
+Department: Marketing
+Salary    : 55000
+------------------------------
+ID        : 105
+Name      : Eva
+Department: Sales
+Salary    : 48000
+

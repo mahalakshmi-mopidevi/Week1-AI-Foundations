@@ -1,0 +1,2 @@
+Welcome to AI Engineer Foundation Program!
+Python File Handling Example

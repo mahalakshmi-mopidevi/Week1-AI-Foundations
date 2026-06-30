@@ -1,0 +1,19 @@
+2.OOPS
+
+-----------------Class and objects------------------
+Student Name: Gayathri
+Student Age : 22
+
+-----------------Inheritance------------------
+Animals make sounds.
+Dog barks.
+
+-----------------Polymorphism------------------
+Birds chirp.
+Cats meow.
+
+-----------------Encapsulation------------------
+Balance: 10000
+
+-----------------Abstraction-----------------
+Area of Square: 25

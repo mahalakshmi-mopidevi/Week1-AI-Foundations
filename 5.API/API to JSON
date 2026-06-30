@@ -1,0 +1,13 @@
+import urllib.request
+import json
+
+url = "https://jsonplaceholder.typicode.com/users"
+
+response = urllib.request.urlopen(url)
+
+data = json.loads(response.read())
+
+with open("users.json", "w") as file:
+    json.dump(data, file, indent=4)
+
+print("Data saved successfully to users.json")
